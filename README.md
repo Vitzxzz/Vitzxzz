@@ -1,16 +1,23 @@
-## Hi there 👋
+# Olá, eu me chamo Vitor Bonfim!
 
-<!--
-**Vitzxzz/Vitzxzz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Sou um estudante de **Ciência da Computação na PUCPR**, em Curitiba - PR 🇧🇷
+Gosto de programar, mexer em hardware e infraestrutura.
 
-Here are some ideas to get you started:
+## 💻 Linguagens e tecnologias
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+![Minhas skills](https://skillicons.dev/icons?i=c,py,js,php,html,css,git,github,vscode&theme=dark)
+
+## 📚 Estudando atualmente
+
+- Algoritmos, ponteiros e recursão em C
+- Python e desenvolvimento web
+- Bancos de dados e redes de computadores
+- Sistemas operacionais e infraestrutura
+
+## 🎯 Interesses
+
+IA · Programação (Front-end e Back-end) · Data centers · Manutenção de computadores · Otimização
+
+## 📫 Contato
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](COLE-O-LINK-DO-SEU-LINKEDIN)
