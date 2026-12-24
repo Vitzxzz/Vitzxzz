@@ -1,11 +1,12 @@
 # Olá, eu me chamo Vitor Bonfim!
 
-Sou um estudante de **Ciência da Computação na PUCPR**, em Curitiba - PR.
-Gosto de programar e buscar inovar criando soluções tecnológicas.
+Sou estudante de **Ciência da Computação na PUCPR**, em Curitiba - PR. Gosto de programar e buscar inovar criando soluções tecnológicas.
+
+Atualmente me encontro em busca de estágio em TI!
 
 ## 💻 Linguagens e tecnologias
 
-![Minhas skills](https://skillicons.dev/icons?i=c,py,js,php,html,css,git,github,vscode&theme=dark)
+![Minhas skills](https://skillicons.dev/icons?i=c,py,js,php,mysql,html,css,git,github,vscode&theme=dark)
 
 ## 📚 Estudando atualmente
 
