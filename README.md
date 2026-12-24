@@ -1,6 +1,6 @@
 # Olá, eu me chamo Vitor Bonfim!
 
-Sou um estudante de **Ciência da Computação na PUCPR**, em Curitiba - PR 🇧🇷
+Sou um estudante de **Ciência da Computação na PUCPR**, em Curitiba - PR.
 Gosto de programar e buscar inovar criando soluções tecnológicas.
 
 ## 💻 Linguagens e tecnologias
